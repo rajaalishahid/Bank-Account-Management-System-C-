@@ -1,3 +1,5 @@
+# Bank Account Management System (C++)
+
 This is a simple console-based banking system developed in C++ using structures.
 
 The program allows users to create a bank account and withdraw money while checking for insufficient balance.
@@ -42,17 +44,21 @@ The program allows users to create a bank account and withdraw money while check
 
 ### Compile:
 
+```bash
 g++ bank_account.cpp -o bank_account
+```
 
 
 ### Run:
 
+```bash
 ./bank_account
+```
 
 
 (For Windows users)
 
-bank_account.exe
+`bank_account.exe`
 
 
 ---
@@ -72,6 +78,10 @@ Remaining Balance: 8000
 
 
 ---
+
+## Limitations
+
+Academic simulation only; not suitable for real financial transactions.
 
 ## 🚀 Future Improvements
 
